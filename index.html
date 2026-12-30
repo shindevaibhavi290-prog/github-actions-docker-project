@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern website deployed with a GitHub Actions CI pipeline and Docker.">
+    <title>DevOps CI Pipeline | Cloud Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="#" class="logo"><span class="logo-mark">D</span> DevOps<span class="accent">Lab</span></a>
+        <span class="status"><span class="status-dot"></span> CI Pipeline Project</span>
+    </header>
+
+    <main class="hero">
+        <div class="eyebrow"><span class="pulse"></span> AUTOMATED DEPLOYMENT</div>
+        <h1>Build. Test.<br><span class="gradient-text">Ship with confidence.</span></h1>
+        <p class="subtitle">
+            A static website powered by modern DevOps practices.
+            Every code change can trigger an automated build, tests,
+            and a Docker image published to Docker Hub.
+        </p>
+
+        <div class="pipeline">
+            <div class="pipeline-step">
+                <span class="step-icon">01</span>
+                <strong>GitHub</strong>
+                <small>Source code</small>
+            </div>
+            <span class="connector">→</span>
+            <div class="pipeline-step">
+                <span class="step-icon">02</span>
+                <strong>Actions</strong>
+                <small>Build & test</small>
+            </div>
+            <span class="connector">→</span>
+            <div class="pipeline-step">
+                <span class="step-icon">03</span>
+                <strong>Docker</strong>
+                <small>Build image</small>
+            </div>
+            <span class="connector">→</span>
+            <div class="pipeline-step">
+                <span class="step-icon">04</span>
+                <strong>Docker Hub</strong>
+                <small>Publish image</small>
+            </div>
+        </div>
+
+        <button id="testButton" class="primary-button" type="button">
+            Test JavaScript <span aria-hidden="true">↗</span>
+        </button>
+        <p id="testResult" class="result" aria-live="polite">Ready to run the application check.</p>
+    </main>
+
+    <footer>
+        <span>DEVOPS LEARNING PROJECT</span>
+        <span>HTML · CSS · JavaScript · Docker</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
