@@ -42,7 +42,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: shindevaibhavi290/github-actions-website
+          images: shindevaibhavi11/github-actions-website
           tags: |
             type=raw,value=latest
             type=sha,format=short
