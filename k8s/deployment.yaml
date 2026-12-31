@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: github-actions-website
+  namespace: default
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: github-actions-website
+  template:
+    metadata:
+      labels:
+        app: github-actions-website
+    spec:
+      containers:
+        - name: website
+          image: shindevaibhavi11/github-actions-website:latest
+          ports:
+            - containerPort: 80
+          imagePullPolicy: Always
